@@ -1,0 +1,2 @@
+# CSV fixtures must stay byte-for-byte as committed (line endings, encodings)
+*.csv -text
