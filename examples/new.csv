@@ -1,0 +1,5 @@
+Id,Date,Customer,Amount,Status
+1004,2026-11-09,Weiß & Co,"65,00",open
+1001,2026-11-02,Müller GmbH,"120,50",paid
+1002,2026-11-03,Café Central,"18,90",paid
+1005,2026-11-12,Öhler OG,"310,00",open

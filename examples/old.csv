@@ -1,0 +1,5 @@
+Id;Date;Customer;Amount;Status
+1001;2026-11-02;Müller GmbH;120,50;open
+1002;2026-11-03;Café Central;18,90;paid
+1003;2026-11-05;Jäger KG;740,00;open
+1004;2026-11-09;Weiß & Co;55,00;open
